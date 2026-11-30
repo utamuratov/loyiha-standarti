@@ -51,7 +51,7 @@ Eng ko'p so'ralgan mavzular (code review, test, deploy, UI) shu fazaga kiradi. R
 
 ### 4-faza: Joriy etish
 
-- [ ] Pilot loyiha bo'yicha retro ([D17](D17-retro-va-standartni-yangilash.md) asosida)
+- [ ] Pilot loyiha bo'yicha retro ([D17](D17-retro-va-standartni-yangilash.md) asosida). Admin panel pilotidan 9 ta standart taklifi yozilgan (2026-11-30): [Pilot takliflari](loyihalar/test-platformasi/D17-pilot-takliflari.md)
 - [ ] Retro natijalari bo'yicha barcha doclarni yangilash
 - [ ] Yangi xodimlar uchun 1 sahifalik qisqa yo'riqnoma (standartga kirish)
 - [ ] Jarayon metrikalarini kuzatishni boshlash va keyingi ko'rib chiqish sanasini belgilash
