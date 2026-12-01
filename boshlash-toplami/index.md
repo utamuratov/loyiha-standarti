@@ -1,6 +1,6 @@
 # Loyiha boshlash to'plami
 
-Bu papka yangi loyihani noldan boshlash uchun to'ldiriladigan fayllar to'plami. Unda birinchi kundan 4-darvozagacha (Boshlash → Talablar → Dizayn → Planlash) kerak bo'ladigan hujjatlar bor. Bu bosqichlarda ishni asosan PM va biznes analitik qiladi.
+Bu papka yangi loyihani noldan boshlash uchun to'ldiriladigan fayllar to'plami. Unda birinchi kundan 4-darvozagacha (Boshlash → Talablar → Dizayn → Planlash) kerak bo'ladigan hujjatlar bor. Bu bosqichlarda ishni asosan PM va biznes analitik qiladi. Loyiha allaqachon ishlab turgan bo'lsa, bu to'plam emas, [mavjud loyihani standartga o'tkazish](https://utamuratov.github.io/loyiha-standarti/mavjud-loyiha.html) tartibi ishlatiladi.
 
 Fayllarda qoidalar takrorlanmaydi: ularda faqat bo'sh forma, kim to'ldirishi va checklist bor. Qoida va uning "nega"si standart docda turadi, har fayl boshida unga havola bor. To'ldirilgan namunani [misol loyihada](https://utamuratov.github.io/loyiha-standarti/loyihalar/test-platformasi/) ko'rish mumkin.
 

@@ -61,6 +61,7 @@ function sidebar(): DefaultTheme.SidebarItem[] {
         { text: 'Jarayon xaritasi', link: '/jarayon-xaritasi' },
         { text: 'Jarayon posteri (A3)', link: '/poster' },
         { text: "Loyiha boshlash to'plami", link: `/${kitDir}` },
+        { text: "Mavjud loyihani o'tkazish", link: '/mavjud-loyiha' },
         { text: 'Manbalar va asoslar', link: '/manbalar' },
       ],
     },
